@@ -1,0 +1,21 @@
+<p>select-all works!</p>
+<h1>All details</h1>
+<button routeLink="/ins">Insert New</button>
+<div class="container">
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Mark</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr *ngFor="let p of GetData">
+                <td>{{p.Name}}</td>
+                <td>{{p.Age}}</td>
+                <td>{{p.Mark}}</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
